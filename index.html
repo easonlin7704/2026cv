@@ -1,280 +1,371 @@
 <!DOCTYPE html>
-<html lang="zh-TW">
+<html lang="zh-Hant">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>林家聖 (Eason Lin) - 履歷</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
-    <style>
-        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700;900&display=swap');
-        body {
-            font-family: 'Noto Sans TC', sans-serif;
-            background-color: #f3f4f6;
-        }
-        .print-break-inside-avoid {
-            break-inside: avoid;
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>林家聖 Eason Lin｜履歷</title>
+<meta name="description" content="林家聖 Eason Lin — 金融創新 / AI 專案管理 / 產品經理。永豐商業銀行綜合企劃處創新應用科科長。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700;900&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy-900:#0f1f38; --navy-800:#16294a; --navy-700:#1d3a66;
+    --ink:#1b2433; --ink-soft:#43505f; --muted:#7a8794;
+    --line:#e5e9f0; --paper:#eef1f6; --card:#ffffff;
+    --tint:#f4f8ff; --tint-line:#dce8fb;
+    --brand:#1f5fd6; --brand-soft:#3b82f6; --brand-ghost:#e8f0fe;
+    --accent:#0fb8a8; --good:#0e9f6e; --good-bg:#e6f6ef;
+    --gold:#b7791f; --gold-bg:#fbf3e0;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{-webkit-text-size-adjust:100%;}
+  body{
+    font-family:"Noto Sans TC","Noto Sans CJK TC","Manrope",system-ui,-apple-system,"Microsoft JhengHei",sans-serif;
+    color:var(--ink); background:var(--paper); line-height:1.7;
+    font-size:14.5px; letter-spacing:.01em; -webkit-font-smoothing:antialiased; padding:34px 16px;
+  }
+  .sheet{
+    max-width:980px; margin:0 auto; background:var(--card); border-radius:18px; overflow:hidden;
+    box-shadow:0 24px 60px -28px rgba(15,31,56,.5),0 4px 14px -8px rgba(15,31,56,.25);
+  }
+
+  /* header */
+  .masthead{
+    position:relative; overflow:hidden; color:#fff; padding:36px 40px 32px;
+    background:
+      radial-gradient(120% 140% at 100% 0%, rgba(15,184,168,.22) 0%, rgba(15,184,168,0) 42%),
+      linear-gradient(135deg,#0f1f38 0%,#16294a 52%,#1c3a66 100%);
+  }
+  .masthead::after{content:"";position:absolute;right:34px;top:26px;width:130px;height:130px;border:1.5px solid rgba(255,255,255,.10);border-radius:50%;}
+  .masthead::before{content:"";position:absolute;right:78px;top:60px;width:130px;height:130px;border:1.5px solid rgba(255,255,255,.07);border-radius:50%;}
+  .name-row{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;position:relative;z-index:2;}
+  .name-cn{font-size:40px;font-weight:900;letter-spacing:.06em;line-height:1.1;}
+  .name-en{font-size:18px;font-weight:500;color:#acc4e8;letter-spacing:.14em;}
+  .role{margin-top:11px;font-size:15.5px;font-weight:500;color:#cdd9ec;letter-spacing:.05em;position:relative;z-index:2;}
+  .role b{color:#7fd6cd;font-weight:600;}
+  .tagline{display:inline-block;margin-top:15px;font-family:"Manrope",sans-serif;font-style:italic;font-size:12.5px;letter-spacing:.05em;color:#9fb6d6;border:1px solid rgba(255,255,255,.16);border-radius:999px;padding:4px 14px;position:relative;z-index:2;}
+
+  /* body grid */
+  .body{display:grid;grid-template-columns:300px 1fr;}
+  .aside{background:#f7f9fc;border-right:1px solid var(--line);padding:30px 26px 36px;}
+  .main{padding:30px 34px 38px;}
+
+  .sec{margin-bottom:26px;}
+  .sec:last-child{margin-bottom:0;}
+  .sec-h{display:flex;align-items:center;gap:9px;font-size:13px;font-weight:700;letter-spacing:.16em;color:var(--brand);text-transform:uppercase;margin-bottom:14px;}
+  .sec-h .bar{width:18px;height:2.5px;background:var(--brand);border-radius:2px;}
+  .sec-h .zh{letter-spacing:.1em;}
+
+  /* education */
+  .edu{position:relative;padding-left:18px;}
+  .edu li{list-style:none;position:relative;margin-bottom:13px;}
+  .edu li::before{content:"";position:absolute;left:-18px;top:7px;width:7px;height:7px;border-radius:50%;background:var(--brand);box-shadow:0 0 0 3px var(--brand-ghost);}
+  .edu li::after{content:"";position:absolute;left:-15px;top:18px;bottom:-15px;width:1.5px;background:var(--line);}
+  .edu li:last-child::after{display:none;}
+  .edu .school{font-weight:700;font-size:14px;color:var(--ink);}
+  .edu .dept{font-size:12.5px;color:var(--muted);}
+
+  /* tags */
+  .tags{display:flex;flex-wrap:wrap;gap:7px;}
+  .tag{font-size:12px;font-weight:500;color:#274b86;background:var(--brand-ghost);border:1px solid var(--tint-line);border-radius:7px;padding:4px 10px;letter-spacing:.02em;}
+
+  /* cert */
+  .cert{display:flex;gap:11px;align-items:flex-start;background:#fff;border:1px solid var(--tint-line);border-left:3px solid var(--accent);border-radius:9px;padding:11px 13px;}
+  .cert .badge{flex:0 0 auto;width:30px;height:30px;border-radius:8px;background:var(--accent);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:12px;font-family:"Manrope";}
+  .cert .t{font-weight:700;font-size:13px;color:var(--ink);}
+  .cert .s{font-size:11.5px;color:var(--muted);}
+  .cert .new{display:inline-block;margin-left:6px;font-size:10px;font-weight:700;color:#0e9f6e;background:var(--good-bg);border-radius:5px;padding:1px 6px;vertical-align:middle;letter-spacing:.06em;}
+
+  /* trait */
+  .trait{margin-bottom:14px;}
+  .trait:last-child{margin-bottom:0;}
+  .trait .th{font-weight:700;font-size:13px;color:var(--ink);display:flex;align-items:center;gap:7px;margin-bottom:3px;}
+  .trait .th .dot{width:6px;height:6px;border-radius:50%;background:var(--accent);}
+  .trait p{font-size:12.5px;color:var(--ink-soft);line-height:1.65;}
+
+  /* sidebar AI projects (compact) */
+  .miniproj{margin-bottom:12px;}
+  .miniproj:last-child{margin-bottom:0;}
+  .miniproj .mt{display:flex;align-items:baseline;justify-content:space-between;gap:8px;font-weight:700;font-size:12.5px;color:var(--navy-800);}
+  .miniproj .mt .mlink{font-size:13px;color:var(--brand);text-decoration:none;flex:0 0 auto;font-weight:700;}
+  .miniproj .mt .mlink:hover{color:var(--accent);}
+  .miniproj .md{font-size:11.5px;color:var(--ink-soft);line-height:1.55;margin-top:3px;}
+  .miniproj .md b{color:var(--navy-700);font-weight:700;}
+  .miniproj .md .ar{color:var(--brand-soft);font-weight:700;padding:0 1px;}
+  .minilinks{list-style:none;margin-top:5px;display:flex;flex-direction:column;gap:5px;}
+  .minilinks li{position:relative;padding-left:13px;font-size:12px;line-height:1.5;}
+  .minilinks li::before{content:"";position:absolute;left:2px;top:7px;width:4px;height:4px;border-radius:1px;background:var(--brand-soft);transform:rotate(45deg);}
+  .minilinks a{color:var(--brand);text-decoration:none;font-weight:600;}
+  .minilinks a:hover{text-decoration:underline;}
+  .mproj-lbl{font-weight:700;font-size:12px;color:var(--muted);letter-spacing:.04em;}
+
+  /* experience */
+  .job{margin-bottom:26px;}
+  .job:last-child{margin-bottom:0;}
+  .co{display:flex;align-items:center;gap:10px;margin-bottom:3px;}
+  .co .mark{width:11px;height:11px;border-radius:50%;background:var(--brand);box-shadow:0 0 0 4px var(--brand-ghost);flex:0 0 auto;}
+  .co .nm{font-size:17px;font-weight:900;letter-spacing:.03em;color:var(--navy-900);}
+  .titlebar{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;padding-left:21px;margin-bottom:10px;}
+  .titlebar .pos{font-size:14.5px;font-weight:700;color:var(--brand);}
+  .titlebar .pos .tie{color:var(--muted);font-weight:500;font-size:12.5px;}
+  .titlebar .when{font-family:"Manrope",sans-serif;font-size:12.5px;font-weight:600;color:var(--muted);letter-spacing:.04em;white-space:nowrap;}
+  .lede{padding-left:21px;font-size:13px;color:var(--ink-soft);margin-bottom:13px;line-height:1.7;}
+  .stack{padding-left:21px;display:flex;flex-direction:column;gap:11px;}
+
+  /* project card */
+  .proj{background:var(--tint);border:1px solid var(--tint-line);border-radius:11px;padding:15px 16px;}
+  .proj-h{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:8px;flex-wrap:wrap;}
+  .proj-h .pn{font-size:14px;font-weight:800;color:var(--navy-800);letter-spacing:.02em;}
+  .proj-h .pn .tag-mini{font-family:"Manrope";font-weight:600;font-size:10.5px;color:var(--brand);background:#fff;border:1px solid var(--tint-line);border-radius:5px;padding:1px 7px;margin-left:7px;letter-spacing:.05em;vertical-align:middle;}
+  .proj .pdesc{font-size:12.5px;color:var(--ink-soft);margin-bottom:8px;line-height:1.65;}
+  .proj .pdesc b{color:var(--navy-800);font-weight:700;}
+  .arrow{color:var(--brand-soft);font-weight:700;padding:0 2px;}
+  .plist{list-style:none;display:flex;flex-direction:column;gap:5px;}
+  .plist li{position:relative;padding-left:16px;font-size:12.5px;color:var(--ink-soft);line-height:1.62;}
+  .plist li::before{content:"";position:absolute;left:2px;top:8px;width:5px;height:5px;border-radius:1.5px;background:var(--brand-soft);transform:rotate(45deg);}
+  .plist b{color:var(--ink);font-weight:700;}
+  .plist a{color:var(--brand);text-decoration:none;font-weight:600;}
+  .plist a:hover{text-decoration:underline;}
+  .hl{color:var(--brand);font-weight:700;font-family:"Manrope","Noto Sans TC",sans-serif;}
+  .case{font-family:"Manrope",sans-serif;font-size:11.5px;font-weight:700;color:var(--brand);text-decoration:none;white-space:nowrap;background:#fff;border:1px solid var(--tint-line);border-radius:6px;padding:3px 9px;}
+  .case:hover{background:var(--brand);color:#fff;}
+  .awards{display:flex;flex-wrap:wrap;gap:6px;margin-top:11px;}
+  .aw{font-size:11px;font-weight:600;border-radius:6px;padding:3px 9px;display:inline-flex;align-items:center;gap:5px;letter-spacing:.02em;}
+  .aw.g{color:var(--good);background:var(--good-bg);}
+  .aw.b{color:#1f5fd6;background:var(--brand-ghost);}
+  .aw.y{color:var(--gold);background:var(--gold-bg);}
+
+  /* plain bullet list */
+  .blist{list-style:none;display:flex;flex-direction:column;gap:7px;}
+  .blist li{position:relative;padding-left:17px;font-size:13px;color:var(--ink-soft);line-height:1.66;}
+  .blist li::before{content:"";position:absolute;left:1px;top:8px;width:6px;height:6px;border-radius:2px;background:var(--brand-soft);transform:rotate(45deg);}
+  .blist b{color:var(--ink);font-weight:700;}
+  .grade{margin-top:11px;padding-left:21px;}
+  .grade .lbl{font-size:11.5px;font-weight:700;color:var(--muted);letter-spacing:.08em;margin-right:6px;}
+  .grade .yr{display:inline-block;font-family:"Manrope";font-size:11px;color:#2e6b4f;background:var(--good-bg);border-radius:5px;padding:2px 7px;margin:2px 4px 2px 0;}
+
+  .divider{height:1px;background:var(--line);margin:24px 0 22px;border:0;}
+  .foot{text-align:center;padding:16px;font-size:11px;color:var(--muted);font-family:"Manrope";letter-spacing:.05em;border-top:1px solid var(--line);background:#fafbfd;}
+
+  @media (max-width:760px){
+    body{padding:14px 8px;font-size:14px;} .sheet{border-radius:12px;}
+    .masthead{padding:26px 22px 24px;} .masthead::after,.masthead::before{display:none;}
+    .name-cn{font-size:31px;}
+    .body{grid-template-columns:1fr;}
+    .aside{border-right:0;border-bottom:1px solid var(--line);}
+    .main{padding:26px 20px 30px;}
+  }
+
+  @page{size:A4;margin:8mm 0;}
+  @media print{
+    html,body{background:#fff;}
+    body{padding:0;font-size:11px;line-height:1.45;letter-spacing:0;}
+    .sheet{box-shadow:none;border-radius:0;max-width:100%;}
+    .masthead{padding:19px 30px 17px;}
+    .body{grid-template-columns:268px 1fr;}
+    .aside{padding:19px 22px 22px;} .main{padding:19px 28px 14px;}
+    .name-cn{font-size:32px;} .name-en{font-size:15px;}
+    .role{margin-top:8px;} .tagline{margin-top:10px;}
+    .co .nm{font-size:15px;}
+    .sec{margin-bottom:17px;}
+    .sec-h{margin-bottom:11px !important;break-after:avoid;}
+    .job{margin-bottom:13px;}
+    .lede{margin-bottom:8px;}
+    .stack{gap:7px;}
+    .proj{padding:10px 12px;}
+    .proj .pdesc{margin-bottom:6px;}
+    .plist{gap:4px;}
+    .awards{margin-top:8px;}
+    .titlebar{margin-bottom:7px;}
+    .grade{margin-top:8px;}
+    .blist{gap:5px;}
+    .divider{margin:10px 0 9px;}
+    .edu li{margin-bottom:10px;}
+    .job,.proj,.cert,.edu li,.trait,.titlebar,.lede,.awards,.grade{break-inside:avoid;page-break-inside:avoid;}
+    .foot{border-top:1px solid var(--line);padding:9px;font-size:10px;}
+    *{-webkit-print-color-adjust:exact !important;print-color-adjust:exact !important;}
+  }
+</style>
 </head>
-<body class="text-gray-800 antialiased p-4 md:p-8">
+<body>
+<div class="sheet">
 
-    <div class="max-w-5xl mx-auto bg-white shadow-xl rounded-2xl overflow-hidden">
-        
-        <!-- Header Section -->
-        <header class="bg-slate-800 text-white p-8 md:p-12 relative overflow-hidden">
-            <div class="absolute top-0 right-0 opacity-10 transform translate-x-1/4 -translate-y-1/4">
-                <i class="fas fa-brain text-9xl"></i>
-            </div>
-            <div class="relative z-10 flex flex-col md:flex-row justify-between items-center md:items-end">
-                <div class="text-center md:text-left mb-6 md:mb-0">
-                    <h1 class="text-4xl md:text-5xl font-bold tracking-wider mb-2">林家聖 <span class="text-2xl font-normal text-slate-300">Eason Lin</span></h1>
-                    <p class="text-xl text-blue-300 font-medium mb-4">金融創新 / AI 專案管理 / 產品經理</p>
-                    <div class="inline-block bg-slate-700/50 rounded-full px-4 py-1 text-sm italic border border-slate-600">
-                        "Never do, never know"
-                    </div>
-                </div>
-                <div class="flex flex-col gap-2 text-sm md:text-right w-full md:w-auto mt-4 md:mt-0 bg-slate-800/80 p-4 rounded-xl border border-slate-700 backdrop-blur-sm">
-                    <a href="tel:0917632060" class="flex items-center md:justify-end hover:text-blue-300 transition">
-                        <i class="fas fa-phone mr-3 w-4 text-center"></i> 0917-632-060
-                    </a>
-                    <a href="mailto:lin04070221@gmail.com" class="flex items-center md:justify-end hover:text-blue-300 transition">
-                        <i class="fas fa-envelope mr-3 w-4 text-center"></i> lin04070221@gmail.com
-                    </a>
-                    <div class="flex items-center md:justify-end text-slate-300 mt-1">
-                        <i class="fas fa-map-marker-alt mr-3 w-4 text-center"></i> 台灣 (Taiwan)
-                    </div>
-                </div>
-            </div>
-        </header>
-
-        <div class="flex flex-col md:flex-row">
-            
-            <!-- Left Column: Core Info -->
-            <aside class="w-full md:w-1/3 bg-slate-50 p-8 border-r border-gray-100">
-                
-                <!-- Education -->
-                <section class="mb-10">
-                    <h2 class="text-xl font-bold text-slate-800 border-b-2 border-blue-500 pb-2 mb-5 flex items-center">
-                        <i class="fas fa-graduation-cap text-blue-500 mr-2"></i> 學歷
-                    </h2>
-                    <ul class="space-y-4">
-                        <li class="relative pl-4 border-l-2 border-slate-300">
-                            <div class="absolute w-2 h-2 bg-blue-500 rounded-full -left-[5px] top-1.5"></div>
-                            <h3 class="font-bold text-gray-800">成功大學</h3>
-                            <p class="text-gray-600 text-sm">企業管理所</p>
-                        </li>
-                        <li class="relative pl-4 border-l-2 border-slate-300">
-                            <div class="absolute w-2 h-2 bg-slate-400 rounded-full -left-[5px] top-1.5"></div>
-                            <h3 class="font-bold text-gray-800">中央大學</h3>
-                            <p class="text-gray-600 text-sm">財務金融系</p>
-                        </li>
-                        <li class="relative pl-4 border-l-2 border-slate-300">
-                            <div class="absolute w-2 h-2 bg-slate-400 rounded-full -left-[5px] top-1.5"></div>
-                            <h3 class="font-bold text-gray-800">台北商業技術學院</h3>
-                            <p class="text-gray-600 text-sm">財稅系</p>
-                        </li>
-                    </ul>
-                </section>
-
-                <!-- Professional Skills & Focus -->
-                <section class="mb-10">
-                    <h2 class="text-xl font-bold text-slate-800 border-b-2 border-blue-500 pb-2 mb-5 flex items-center">
-                        <i class="fas fa-bolt text-blue-500 mr-2"></i> 核心專業
-                    </h2>
-                    <div class="flex flex-wrap gap-2">
-                        <span class="bg-blue-100 text-blue-800 text-xs px-3 py-1.5 rounded-full font-medium">GenAI 專案落地</span>
-                        <span class="bg-blue-100 text-blue-800 text-xs px-3 py-1.5 rounded-full font-medium">RAG 架構與 LLM 應用</span>
-                        <span class="bg-blue-100 text-blue-800 text-xs px-3 py-1.5 rounded-full font-medium">預測式 AI</span>
-                        <span class="bg-blue-100 text-blue-800 text-xs px-3 py-1.5 rounded-full font-medium">金融科技趨勢研究</span>
-                        <span class="bg-blue-100 text-blue-800 text-xs px-3 py-1.5 rounded-full font-medium">虛擬資產業務規劃</span>
-                        <span class="bg-slate-200 text-slate-700 text-xs px-3 py-1.5 rounded-full font-medium">跨處專案統籌</span>
-                        <span class="bg-slate-200 text-slate-700 text-xs px-3 py-1.5 rounded-full font-medium">商業模式設計</span>
-                        <span class="bg-slate-200 text-slate-700 text-xs px-3 py-1.5 rounded-full font-medium">Prompt Engineering</span>
-                    </div>
-                </section>
-
-                <!-- Interests -->
-                <section>
-                    <h2 class="text-xl font-bold text-slate-800 border-b-2 border-blue-500 pb-2 mb-5 flex items-center">
-                        <i class="fas fa-heart text-blue-500 mr-2"></i> 個人特質與興趣
-                    </h2>
-                    <ul class="space-y-4 text-sm text-gray-600">
-                        <li class="flex items-start">
-                            <i class="fas fa-running text-slate-400 mt-1 mr-3"></i>
-                            <div>
-                                <strong class="text-gray-700 block mb-1">運動與毅力</strong>
-                                連續五年參加大小龍舟競賽並擔任投槳手；曾挑戰100天連續健身成功減重6公斤；熱愛特殊路跑(鐵道馬拉松連續四年、太魯閣、南橫、不厭亭半馬)。
-                            </div>
-                        </li>
-                        <li class="flex items-start">
-                            <i class="fas fa-podcast text-slate-400 mt-1 mr-3"></i>
-                            <div>
-                                <strong class="text-gray-700 block mb-1">知識輸入</strong>
-                                善用時間收聽新聞類Podcast (股癌、數位時代、闖天下、哈佛管理學、全球串連早安新聞)。
-                            </div>
-                        </li>
-                        <li class="flex items-start">
-                            <i class="fas fa-robot text-slate-400 mt-1 mr-3"></i>
-                            <div>
-                                <strong class="text-gray-700 block mb-1">生成式 AI 實作與應用</strong>
-                                持續學習生成式 AI 為自己能力加分，能實際應用於：修改網頁內容、建立處內抽獎小程式、開發自動化資訊解析程式，以及製作網頁整理並分享研究。
-                                <div class="mt-2.5 flex flex-col gap-2">
-                                    <a href="https://easonlin7704.github.io/Stablecoin-/" target="_blank" class="bg-white hover:bg-slate-100 text-blue-700 text-xs px-2.5 py-1.5 rounded flex items-center transition border border-blue-200 w-fit">
-                                        <i class="fas fa-external-link-alt mr-1.5 text-blue-400"></i> 實作網頁：穩定幣研究分享
-                                    </a>
-                                    <a href="https://easonlin7704.github.io/jpstablecoin/" target="_blank" class="bg-white hover:bg-slate-100 text-blue-700 text-xs px-2.5 py-1.5 rounded flex items-center transition border border-blue-200 w-fit">
-                                        <i class="fas fa-external-link-alt mr-1.5 text-blue-400"></i> 實作網頁：日本穩定幣研究
-                                    </a>
-                                    <a href="https://easonlin7704.github.io/test_sofi/" target="_blank" class="bg-white hover:bg-slate-100 text-blue-700 text-xs px-2.5 py-1.5 rounded flex items-center transition border border-blue-200 w-fit">
-                                        <i class="fas fa-external-link-alt mr-1.5 text-blue-400"></i> 實作網頁：SoFi 研究分享
-                                    </a>
-                                    <div class="bg-white text-blue-700 text-xs px-2.5 py-2 rounded flex flex-col border border-blue-200 w-fit">
-                                        <span class="flex items-center font-medium mb-1.5"><i class="fas fa-cogs mr-1.5 text-blue-400"></i> 自動化程式：股癌周報內容解析</span>
-                                        <div class="flex flex-wrap gap-1.5">
-                                            <span class="bg-slate-100 text-slate-600 text-[10px] px-1.5 py-0.5 rounded font-mono">Whisper</span>
-                                            <span class="bg-slate-100 text-slate-600 text-[10px] px-1.5 py-0.5 rounded font-mono">RSS</span>
-                                            <span class="bg-slate-100 text-slate-600 text-[10px] px-1.5 py-0.5 rounded font-mono">OpenAI API</span>
-                                            <span class="bg-slate-100 text-slate-600 text-[10px] px-1.5 py-0.5 rounded font-mono">自動化流程</span>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </li>
-                    </ul>
-                </section>
-
-            </aside>
-
-            <!-- Right Column: Experience -->
-            <main class="w-full md:w-2/3 p-8">
-                <h2 class="text-2xl font-bold text-slate-800 border-b-2 border-slate-200 pb-3 mb-8 flex items-center">
-                    <i class="fas fa-briefcase text-slate-600 mr-3"></i> 工作經歷
-                </h2>
-
-                <!-- SinoPac Section Chief -->
-                <div class="mb-10 print-break-inside-avoid relative">
-                    <div class="absolute w-0.5 h-full bg-slate-200 left-[7px] top-8 z-0"></div>
-                    
-                    <div class="relative z-10 flex items-center mb-2">
-                        <div class="w-4 h-4 rounded-full bg-blue-600 border-4 border-white shadow-sm mr-3"></div>
-                        <h3 class="text-xl font-bold text-slate-800">永豐商業銀行</h3>
-                    </div>
-                    
-                    <div class="ml-7">
-                        <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center mb-4">
-                            <h4 class="text-lg font-semibold text-blue-700">綜合企劃處 創新應用科 科長</h4>
-                            <span class="text-sm font-medium text-slate-500 bg-slate-100 px-3 py-1 rounded-full mt-2 sm:mt-0">2025 / 05 - 至今</span>
-                        </div>
-                        
-                        <p class="text-gray-700 mb-4 text-sm leading-relaxed">
-                            <strong>帶領 5 人團隊</strong>，負責推動內外部 GAI (Generative AI) 專案並實際進行落地規劃。主導之每項專案皆為<strong>跨處級別的重點協作</strong>，涵蓋外部金融科技趨勢研究、虛擬資產業務台灣發展評估，及高階主管特辦主題研究案。
-                        </p>
-
-                        <div class="space-y-4">
-                            <!-- Project 1 -->
-                            <div class="bg-blue-50/50 p-4 rounded-xl border border-blue-100">
-                                <div class="flex flex-wrap items-center gap-2 mb-2">
-                                    <h5 class="font-bold text-slate-800">Orbit.AI 投資水晶球專案負責人</h5>
-                                    <a href="https://bank.sinopac.com/sinopacBT/webevents/orbitai/index.html?market=usd" target="_blank" class="text-blue-500 hover:text-blue-700 text-xs flex items-center ml-auto">
-                                        <i class="fas fa-external-link-alt mr-1"></i> 查看專案
-                                    </a>
-                                </div>
-                                <p class="text-sm text-gray-600 mb-3">從 0 到 1 建構平台，身兼規劃者及執行者，並統籌跨部門資源協作。</p>
-                                <ul class="text-sm text-gray-700 list-disc pl-5 space-y-1 mb-3">
-                                    <li><strong>技術與規劃：</strong>導入 <strong>RAG 架構</strong>與<strong>預測式 AI</strong> 技術，並根據 <strong>LLM 版本更迭</strong>持續優化系統流程、資料庫整理方式、Prompt 指令與前端畫面。</li>
-                                    <li><strong>執行：</strong>提出完整需求並追蹤執行進度，確保跨處專案順利落地並持續拓展相關功能。</li>
-                                    <li><strong>成效：</strong>上線一年半超過 <span class="text-blue-600 font-bold">4 萬人訂閱</span>及 <span class="text-blue-600 font-bold">20 萬瀏覽量</span>。</li>
-                                </ul>
-                                <div class="flex flex-wrap gap-2 mt-2">
-                                    <span class="bg-yellow-100 text-yellow-800 text-xs px-2 py-1 rounded flex items-center"><i class="fas fa-trophy mr-1 text-yellow-600"></i> 新型+發明專利通過</span>
-                                    <span class="bg-yellow-100 text-yellow-800 text-xs px-2 py-1 rounded flex items-center"><i class="fas fa-award mr-1 text-yellow-600"></i> The Asset Best Digital Wealth Management</span>
-                                    <span class="bg-yellow-100 text-yellow-800 text-xs px-2 py-1 rounded flex items-center"><i class="fas fa-medal mr-1 text-yellow-600"></i> 金鋒獎</span>
-                                </div>
-                            </div>
-
-                            <!-- Project 2 -->
-                            <div class="bg-white p-4 rounded-xl border border-slate-200">
-                                <h5 class="font-bold text-slate-800 mb-1">內部理專市場資訊助手 <span class="text-xs font-normal text-slate-500 ml-2">(2025/10 - 至今)</span></h5>
-                                <p class="text-sm text-gray-600 mb-2">跨處協作建構日更市場摘要訊息，依據不同市場提供正反面論述，同步導入客戶名單，完成「資訊 → 建議話題 → 客戶名單」的流暢服務。</p>
-                                <ul class="text-sm text-gray-700 list-disc pl-5 space-y-1">
-                                    <li><strong>規劃：</strong>系統設計、流程設計、指令設計、關鍵字方法論設計。</li>
-                                    <li><strong>成效：</strong>超過 <span class="text-blue-600 font-bold">75%</span> 理專使用，上線至今瀏覽量超過 <span class="text-blue-600 font-bold">2 萬</span>。</li>
-                                </ul>
-                            </div>
-
-                            <!-- Project 3 -->
-                            <div class="bg-white p-4 rounded-xl border border-slate-200">
-                                <h5 class="font-bold text-slate-800 mb-1">虛擬資產規劃與研究</h5>
-                                <ul class="text-sm text-gray-700 list-disc pl-5 space-y-1">
-                                    <li>參與試辦規劃，負責撰寫試辦文件、商業流程設計、損益評估。</li>
-                                    <li>負責穩定幣潛在業務及趨勢研究，產出可行之 POC 流程。<strong>目前已研擬具體可推進之業務路徑，並定期與高階主管進行呈報。</strong></li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- SinoPac PM -->
-                <div class="mb-10 print-break-inside-avoid relative">
-                    <div class="absolute w-0.5 h-full bg-slate-200 left-[7px] top-8 z-0"></div>
-                    
-                    <div class="relative z-10 flex items-center mb-2">
-                        <div class="w-4 h-4 rounded-full bg-slate-300 border-4 border-white shadow-sm mr-3"></div>
-                        <h4 class="text-lg font-semibold text-slate-700">專案規劃副理</h4>
-                    </div>
-                    
-                    <div class="ml-7">
-                        <div class="flex justify-between items-center mb-2">
-                            <span class="text-sm text-slate-500"></span>
-                            <span class="text-sm font-medium text-slate-500">2018 / 07 - 2025 / 04</span>
-                        </div>
-                        <ul class="text-sm text-gray-700 list-disc pl-5 space-y-2 mb-4">
-                            <li><strong>專案與 AI 導入：</strong>將 AI 信貸指數串連客服與行銷團隊，半年帶來約 <span class="text-blue-600 font-bold">六千萬</span> 撥款金額；採用四大面向數據建置 A/B/C 投資熱度分群，並首創使用 GEN.AI 提供數位主播導讀。</li>
-                            <li><strong>客群經營 (薪轉客群 PM)：</strong>任內達成 AUM 每年成長 <span class="text-blue-600 font-bold">15%</span>，AP 每年成長 <span class="text-blue-600 font-bold">8%</span>。</li>
-                            <li><strong>策略合作：</strong>與 BNPL 業者達成策略合作，展開法人融資、個人信貸、金流管理、跨境旅遊四大主軸；帶領小組進行區塊鏈、微型商戶金流商機研究。</li>
-                            <li><strong>產品創新：</strong>打造「小豬撲滿」產品，提供零錢轉存的小額投資模式。</li>
-                            <li><strong>管理與支持：</strong>負責部門 KPI 制定、新組織建立、新員/創業競賽小組導師，並擔任戰略推動小組組長，評估全行 MA 提案。</li>
-                        </ul>
-                        <div class="bg-green-50 text-green-800 text-xs px-3 py-2 rounded-lg inline-block border border-green-200">
-                            <strong>歷年考績：</strong>甲上(2019)、優(2020)、優(2021)、優(2022)、優(2023)、優(2024)、優(2025)
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Cathay -->
-                <div class="print-break-inside-avoid relative">
-                    <div class="relative z-10 flex items-center mb-2">
-                        <div class="w-4 h-4 rounded-full bg-green-600 border-4 border-white shadow-sm mr-3"></div>
-                        <h3 class="text-xl font-bold text-slate-800">國泰世華銀行</h3>
-                    </div>
-                    
-                    <div class="ml-7">
-                        <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center mb-2">
-                            <h4 class="text-lg font-semibold text-slate-700">ATM 產品經理</h4>
-                            <span class="text-sm font-medium text-slate-500 mt-2 sm:mt-0">2015 / 07 - 2018 / 06</span>
-                        </div>
-                        <p class="text-gray-700 mb-2 text-sm">
-                            結合異業需求，統籌功能設計、機型研究、裝機時程、系統開發及行銷活動。
-                        </p>
-                        <ul class="text-sm text-gray-700 list-disc pl-5 space-y-2 mb-4">
-                            <li>成功簽訂與全家、萊爾富擴大合作專案。</li>
-                            <li>導入 <span class="font-bold">QR Code 快速企業入金</span>功能，解決全家便利商店不同性質入金且易輸入錯誤的痛點。</li>
-                            <li>打造市場第一家<span class="font-bold">透過 ATM 儲值電支帳戶</span>的功能。</li>
-                        </ul>
-                        <div class="bg-slate-100 text-slate-600 text-xs px-3 py-2 rounded-lg inline-block border border-slate-200">
-                            <strong>歷年考績：</strong>3前(2015)、3前(2016)、3前(2017)
-                        </div>
-                    </div>
-                </div>
-
-            </main>
-        </div>
+  <header class="masthead">
+    <div class="name-row">
+      <span class="name-cn">林家聖</span>
+      <span class="name-en">Eason Lin</span>
     </div>
+    <div class="role">金融創新 ・ <b>AI 專案管理</b> ・ 產品經理</div>
+    <span class="tagline">“ Never do, never know ”</span>
+  </header>
 
-    <footer class="text-center text-gray-400 text-xs mt-8 mb-4">
-        &copy; 2026 Eason Lin. All rights reserved.
-    </footer>
+  <div class="body">
 
+    <!-- SIDEBAR -->
+    <aside class="aside">
+
+      <section class="sec">
+        <div class="sec-h"><span class="bar"></span><span class="zh">學歷</span></div>
+        <ul class="edu">
+          <li><div class="school">國立成功大學</div><div class="dept">企業管理研究所（碩士）</div></li>
+          <li><div class="school">國立中央大學</div><div class="dept">財務金融學系</div></li>
+        </ul>
+      </section>
+
+      <section class="sec">
+        <div class="sec-h"><span class="bar"></span><span class="zh">核心專業</span></div>
+        <div class="tags">
+          <span class="tag">GenAI 專案落地</span>
+          <span class="tag">RAG 架構與 LLM 應用</span>
+          <span class="tag">預測式 AI</span>
+          <span class="tag">金融科技趨勢研究</span>
+          <span class="tag">虛擬資產業務規劃</span>
+          <span class="tag">跨處專案統籌</span>
+          <span class="tag">商業模式設計</span>
+          <span class="tag">Prompt Engineering</span>
+        </div>
+      </section>
+
+      <section class="sec">
+        <div class="sec-h"><span class="bar"></span><span class="zh">專業證照</span></div>
+        <div class="cert">
+          <div class="badge">AI</div>
+          <div>
+            <div class="t">iPAS AI 應用規劃師<span class="new">NEW</span></div>
+            <div class="s">經濟部產業人才能力鑑定・初階</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="sec">
+        <div class="sec-h"><span class="bar"></span><span class="zh">生成式 AI 實作與研究</span></div>
+
+        <div class="miniproj">
+          <div class="mt"><span>股癌週報自動化流程</span><a class="mlink" href="https://easonlin7704.github.io/GooayeBot/reports/report_20260611_0225.html" target="_blank" rel="noopener">案例 ↗</a></div>
+          <div class="md"><b>語音</b><span class="ar">→</span><b>文字</b><span class="ar">→</span><b>關鍵字</b><span class="ar">→</span><b>新聞數據佐證</b><span class="ar">→</span><b>自動寄發</b>，端到端全自動化流程。</div>
+        </div>
+
+        <div class="miniproj">
+          <div class="mt"><span>金融科技趨勢日報・自動排程</span><a class="mlink" href="https://easonlin7704.github.io/fintech-daily-report/reports/2026-06-11.html" target="_blank" rel="noopener">案例 ↗</a></div>
+          <div class="md">每日自動彙整金融科技趨勢，定時產製並發布科內趨勢日報。</div>
+        </div>
+
+        <div class="miniproj">
+          <div class="mproj-lbl">研究報告</div>
+          <ul class="minilinks">
+            <li><a href="https://easonlin7704.github.io/Stablecoin-/" target="_blank" rel="noopener">穩定幣效益分析 ↗</a></li>
+            <li><a href="https://easonlin7704.github.io/Mercury/" target="_blank" rel="noopener">Mercury 案例分析 ↗</a></li>
+            <li><a href="https://easonlin7704.github.io/ccvs/" target="_blank" rel="noopener">數據治理競業分析 ↗</a></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="sec">
+        <div class="sec-h"><span class="bar"></span><span class="zh">知識輸入</span></div>
+        <div class="trait">
+          <p>善用零碎時間收聽新聞與商業 Podcast：股癌、數位時代、闖天下、哈佛管理學、全球串連早安新聞。持續追蹤金融科技、AI 與虛擬資產領域動態。</p>
+        </div>
+      </section>
+
+    </aside>
+
+    <!-- MAIN -->
+    <main class="main">
+      <div class="sec-h" style="margin-bottom:18px;"><span class="bar"></span><span class="zh">工作經歷</span></div>
+
+      <!-- JOB 1 -->
+      <article class="job">
+        <div class="co"><span class="mark"></span><span class="nm">永豐商業銀行</span></div>
+        <div class="titlebar">
+          <div class="pos">綜合企劃處・創新應用科 科長 <span class="tie">／ 整合規劃科 科長（兼任）</span></div>
+          <div class="when">2025 / 05 – 至今</div>
+        </div>
+        <p class="lede">帶領 5 人團隊，負責推動內外部 GAI（Generative AI）專案並實際進行落地規劃。主導之每項專案皆為跨處級別的重點協作，涵蓋外部金融科技趨勢研究、虛擬資產業務台灣發展評估，及高階主管特辦主題研究案。</p>
+
+        <div class="stack">
+
+          <div class="proj">
+            <div class="proj-h"><div class="pn">Orbit.AI 投資水晶球<span class="tag-mini">專案負責人</span></div></div>
+            <p class="pdesc">從 0 到 1 建構平台，身兼規劃者及執行者，並統籌跨部門資源協作。</p>
+            <ul class="plist">
+              <li><b>技術與規劃：</b>導入 RAG 架構與預測式 AI 技術，並依 LLM 版本更迭持續優化系統流程、資料庫整理方式、Prompt 指令與前端畫面。</li>
+              <li><b>執行：</b>提出完整需求並追蹤執行進度，確保跨處專案順利落地並持續拓展相關功能。</li>
+              <li><b>對外版成效：</b>上線一年半累計超過 <span class="hl">4 萬人</span> 訂閱、<span class="hl">20 萬</span> 瀏覽量。</li>
+              <li><b>內部版成效：</b>行內使用率達 <span class="hl">90%</span>，瀏覽次數累計超過 <span class="hl">36,000 次</span>。</li>
+            </ul>
+            <div class="awards">
+              <span class="aw b">📄 新型＋發明專利通過</span>
+              <span class="aw g">🏆 The Asset Best Digital Wealth Management</span>
+              <span class="aw y">🥇 金鋒獎</span>
+            </div>
+          </div>
+
+          <div class="proj">
+            <div class="proj-h"><div class="pn">內部理專市場資訊助手<span class="tag-mini">2025/10 – 至今</span></div></div>
+            <p class="pdesc">跨處協作建構日更市場摘要訊息，依不同市場提供正反面論述，同步導入客戶名單，完成「資訊 → 建議話題 → 客戶名單」的流暢服務。</p>
+            <ul class="plist">
+              <li><b>規劃：</b>系統設計、流程設計、指令設計、關鍵字方法論設計。</li>
+              <li><b>成效：</b>超過 <span class="hl">75%</span> 理專使用，上線至今瀏覽量超過 <span class="hl">2 萬</span>。</li>
+            </ul>
+          </div>
+
+          <div class="proj">
+            <div class="proj-h"><div class="pn">虛擬資產規劃與研究</div></div>
+            <ul class="plist">
+              <li>參與試辦規劃，負責撰寫試辦文件、商業流程設計、損益評估。</li>
+              <li>負責穩定幣潛在業務及趨勢研究，產出可行之 POC 流程；目前已研擬具體可推進之業務路徑，並定期與高階主管進行呈報。</li>
+            </ul>
+          </div>
+
+        </div>
+      </article>
+
+      <!-- JOB 2 -->
+      <article class="job">
+        <div class="co"><span class="mark"></span><span class="nm">永豐商業銀行</span></div>
+        <div class="titlebar">
+          <div class="pos">專案規劃副理</div>
+          <div class="when">2018 / 07 – 2025 / 04</div>
+        </div>
+        <ul class="blist" style="padding-left:21px;">
+          <li><b>專案與 AI 導入：</b>將 AI 信貸指數串連客服與行銷團隊，半年帶來約 <span class="hl">六千萬</span> 撥款金額；採用四大面向數據建置 A/B/C 投資熱度分群，並首創使用 GEN.AI 提供數位主播導讀。</li>
+          <li><b>客群經營（薪轉客群 PM）：</b>任內達成 AUM 每年成長 <span class="hl">15%</span>、AP 每年成長 <span class="hl">8%</span>。</li>
+          <li><b>策略合作：</b>與 BNPL 業者達成策略合作，展開法人融資、個人信貸、金流管理、跨境旅遊四大主軸；帶領小組進行區塊鏈、微型商戶金流商機研究。</li>
+          <li><b>產品創新：</b>打造「小豬撲滿」產品，提供零錢轉存的小額投資模式。</li>
+          <li><b>管理與支持：</b>負責部門 KPI 制定、新組織建立、新員／創業競賽小組導師，並擔任戰略推動小組組長，評估全行 MA 提案。</li>
+        </ul>
+        <div class="grade">
+          <span class="lbl">歷年考績</span>
+          <span class="yr">甲上 2019</span><span class="yr">優 2020</span><span class="yr">優 2021</span><span class="yr">優 2022</span><span class="yr">優 2023</span><span class="yr">優 2024</span><span class="yr">優 2025</span>
+        </div>
+      </article>
+
+      <hr class="divider">
+
+      <!-- JOB 3 -->
+      <article class="job">
+        <div class="co"><span class="mark"></span><span class="nm">國泰世華銀行</span></div>
+        <div class="titlebar">
+          <div class="pos">金融支付處・ATM 產品經理</div>
+          <div class="when">2015 / 07 – 2018 / 06</div>
+        </div>
+        <p class="lede">結合異業需求，統籌功能設計、機型研究、裝機時程、系統開發及行銷活動之完整商業活動。</p>
+        <ul class="blist" style="padding-left:21px;">
+          <li><b>全家／萊爾富合作案：</b>成功簽訂並擴大裝機合作專案，並首創 ATM 跨業累點功能。</li>
+          <li><b>QR Code 快速企業入金：</b>解決全家便利商店不同性質入金且店家易輸入錯誤的痛點。</li>
+          <li><b>市場首創：</b>打造市場第一家透過 ATM 儲值電支帳戶的功能。</li>
+        </ul>
+        <div class="grade">
+          <span class="lbl">歷年考績</span>
+          <span class="yr">3前 2015</span><span class="yr">3前 2016</span><span class="yr">3前 2017</span>
+        </div>
+      </article>
+
+    </main>
+  </div>
+
+  <footer class="foot">© 2026 林家聖 Eason Lin　·　Never do, never know</footer>
+</div>
 </body>
 </html>
